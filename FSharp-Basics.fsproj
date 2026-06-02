@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+    <PropertyGroup>
+        <OutputType>Exe</OutputType>
+        <TargetFramework>net8.0</TargetFramework>
+        <RootNamespace>FSharp_Basics</RootNamespace>
+    </PropertyGroup>
+
+    <ItemGroup>
+	    <Compile Include="01_Grundkonzepte\Paradigmen.fs" />
+        <Compile Include="02_Pure_Functions_Recursion\Recursion.fs" />
+        <Compile Include="03_High_Order_Functions\HighOrderFunctions.fs" />
+        <Compile Include="04_Currying_Closures\CurryingClosures.fs" />
+        <Compile Include="05_Tuples_Records\TuplesRecords.fs" />
+        <Compile Include="06_Finance_Project\FinanceCalculator.fs" />
+        <Compile Include="Program.fs" />
+        <Content Include=".gitignore" />
+        <Content Include="README.md" />
+    </ItemGroup>
+
+</Project>
